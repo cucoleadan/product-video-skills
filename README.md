@@ -2,6 +2,8 @@
 
 The skills I use with [Claude Code](https://claude.com/claude-code) and [Remotion](https://www.remotion.dev) to make presentation and product videos for my apps. Claude writes every frame as React code, so these skills teach it motion design: art direction, timing, composition, type and the structure of a launch video.
 
+[Watch the video I made with them](https://youtu.be/WCoEelrPGgM).
+
 ## Where the skills come from
 
 Most of them come from [iart-ai](https://github.com/iart-ai/motion-skills), MIT licensed. I copied seven of them as they are and only removed their promo footers. Each folder keeps its `LICENSE` and has a `SOURCE` note with the repo, the commit and the date.
